@@ -1,7 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import QueryProvider from "@/components/QueryProvider";
-import ThemeRegistry from "@/components/ThemeRegistry"; // ✅ Removed space in the path
+import ThemeRegistry from "@/components/ThemeRegistry"; 
 import { Box } from "@mui/material";
 import Nav from "@/components/Nav";
 import React from "react";
