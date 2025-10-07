@@ -1,14 +1,13 @@
 # Mini Wallet App 
-
-This repository is a ready-to-run  the "Mini Wallet App" assessment.
-It uses **Next.js**, **Material UI**, and **TanStack Query** (React Query) for fetching exchange rates.
+This repository contains a fully functional Mini Wallet App built using Next.js, Material UI (MUI), and TanStack Query (React Query) for fetching exchange rates and managing app state efficiently..
 
 ## Features
-- Start wallet with default balance of 1000 USD
-- Deposit / Withdraw with validation
-- Transaction history (with timestamp, amount, type, balance remaining)
-- Balance shown in USD + converted currencies using exchange rates API
-- Persistent state in localStorage
+- `Start wallet with a default balance of 1000 USD`
+- `Deposit / ➖ Withdraw funds with validation`
+- `Transaction history (timestamp, amount, type, and balance remaining)`
+- `Balance shown in USD and converted currencies via an exchange rate API`
+- `Persistent wallet state using localStorage`
+- `Loading and error handling for exchange rate requests`
 
 ## Bonus
 - Loading and error handling for exchange rates
@@ -18,25 +17,28 @@ It uses **Next.js**, **Material UI**, and **TanStack Query** (React Query) for f
 ```bash
 npm install
 # or
-yarn
+yarn 
 ```
 2. Run dev server:
 ```bash
 npm run dev
-```
+yarn dev
 
 ## API for exchange rates used
-https://open.er-api.com/v6/latest/USD
+-  https://open.er-api.com/v6/latest/USD
 
 ## Folder structure (important files)
-- `pages/_app.js` - Providers (React Query, MUI theme)
-- `pages/page.js` - Home page (balance, quick deposit/withdraw)
-- `pages/transactions.js` - Full transaction history
-- `components/BalanceCard.jsx` - Balance display
-- `components/TransactionDialog.jsx` - Deposit/Withdraw dialog
-- `components/TransactionList.jsx` - Transaction list & helpers
-- `lib/exchange.js` - Exchange rate fetcher using axios
-- `utils/localStore.js` - localStorage helpers
+- `app/layout.js` - Providers (React Query, MUI theme)
+- `app/page.js` - Home page (balance, quick deposit/withdraw)
+- `app/transactions/page.js` - Full transaction history
+- `components/ThemeRegistry.js` - component to mount MUI theme provider
+- `components/QueryProvider.js` - component to mount React Query
+- `components/CustomButton/CustomDepositButton.js` - Deposit button
+- `components/CustomButton/CustomWithdrawButton.js` - Withdraw button
+- `components/CustomDialog/DepositDialog.js` - Deposit dialog
+- `components/CustomDialog/WithdrawDialog.js` - Withdraw dialog
+- `components/TransactionCard.js` - Transaction card detailing trsansaction carried out
+- `utils/formatWalletBalance.js` - format curreny
 
 ## 
-Deploy on Github
+Host on Github
